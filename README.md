@@ -2,6 +2,8 @@
 
 Take any page apart. Give it a URL and get its motion, type, color and buttons as tokens, on a design system page you can click through.
 
+**See it live: [teardown-skill.vercel.app](https://teardown-skill.vercel.app)**
+
 ![The Teardown page, showing a design system pulled from a website](docs/preview.png)
 
 ```sh
