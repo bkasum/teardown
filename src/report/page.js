@@ -22,18 +22,18 @@ export function buildPage(system, files) {
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="robots" content="noindex" />
-<title>${esc(host)}: design system</title>
+<title>Design system: ${esc(host)}</title>
 <style>${chrome}${file('./report.css')}</style>
 <style>${site}</style>
 </head>
 <body data-ease="${esc(clean(main))}">
-<header class="top"><nav class="wrap nav" aria-label="Main"><a href="#top" class="brand">${esc(host)}</a><a href="#motion">Motion</a><a href="#type">Type</a><a href="#color">Color</a><a href="#buttons">Buttons</a><a href="#shape">Shape</a><a href="#export">Export</a><button type="button" id="theme">Light</button></nav></header>
+<header class="top"><nav class="wrap nav" aria-label="Main"><a href="#top" class="brand">${esc(host)}</a><a href="#type">Type</a><a href="#color">Color</a><a href="#motion">Motion</a><a href="#buttons">Buttons</a><a href="#shape">Shape</a><a href="#export">Export</a><button type="button" id="theme">Light</button></nav></header>
 <main>
-<div class="wrap hero"><h1>${esc(host).replaceAll('.', '<wbr>.')}</h1><p class="lead">The motion, type, color and buttons of <a href="${esc(system.url)}">one page</a>, measured in a real browser on ${when(system.date)} in ${system.scheme} mode.</p>
+<div class="wrap hero"><h1>Design system</h1><p class="address"><a href="${esc(system.url)}">${esc(host).replaceAll('.', '<wbr>.')}</a></p><p class="lead">The type, color, motion and buttons of one page, measured in a real browser on ${when(system.date)} in ${system.scheme} mode.</p>
 <div class="actions"><button type="button" class="button" data-file-copy="tokens.css">Copy tokens</button><button type="button" class="button quiet" data-file-copy="figma.md">Copy Figma prompt</button></div></div>
-${motionSection(system)}
 ${typeSection(system)}
 ${colorSection(system)}
+${motionSection(system)}
 ${buttonSection(system)}
 ${shapeSection(system)}
 <section class="wrap" id="export">${head('Take it with you.', 'CSS for code, JSON for Figma variables, and a prompt for the Figma MCP server.')}

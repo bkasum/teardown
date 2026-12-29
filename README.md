@@ -1,6 +1,6 @@
 # Teardown
 
-Take any page apart. Give it a URL and get its motion, type, color and buttons as tokens, on a design system page you can click through.
+Take any page apart. Give it a URL and get its type, color, motion and buttons as tokens, on a design system page you can click through.
 
 **See it live: [teardown-skill.vercel.app](https://teardown-skill.vercel.app)**
 
@@ -16,7 +16,7 @@ It takes about 20 seconds and needs Node 20 or later, plus Google Chrome or Micr
 
 | File | What it is |
 | --- | --- |
-| `index.html` | The design system page. One file, works offline. |
+| `index.html` | The design system page: type styles, colors, motion, buttons, shape. One file, works offline. |
 | `tokens.css` | Variables, text styles, buttons with every state, and keyframes. |
 | `figma.json` | Variables you can drag into Figma. |
 | `figma.md` | A prompt that builds variables, text styles and a button component through the Figma MCP server. |

@@ -2,9 +2,11 @@ h3 { font-size: 1rem; font-weight: 590; }
 strong { font-weight: 510; }
 small, .note, .bar p { font-size: 0.8125rem; color: var(--soft); }
 code, pre { font: 0.8125rem/1.75 var(--mono); letter-spacing: 0; }
-.hero h1 { max-width: none; overflow-wrap: anywhere; font-size: clamp(1.75rem, 5vw, 2.75rem); }
+.address { margin-top: 0.75rem; font-size: clamp(1.125rem, 3vw, 1.5rem); line-height: 1.35; letter-spacing: -0.014em; overflow-wrap: anywhere; }
+.address a { color: var(--soft); }
+.address a:hover { color: var(--ink); }
 .framed .hero { padding-top: 3.5rem; }
-.framed #motion { padding-top: 4rem; }
+.framed #type { padding-top: 4rem; }
 main section { padding-top: clamp(5rem, 10vw, 8rem); }
 .note { margin-top: 1.25rem; max-width: 44rem; }
 .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1.5rem; margin: 3rem 0 1rem; min-height: 2.25rem; }

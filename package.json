@@ -1,7 +1,7 @@
 {
 	"name": "@bkasum/teardown",
 	"version": "0.1.0",
-	"description": "Take any page apart. Pulls its motion, type, color and buttons into tokens and a design system page.",
+	"description": "Take any page apart. Pulls its type, color, motion and buttons into tokens and a design system page.",
 	"license": "MIT",
 	"author": "Ben Kasum (https://benkasum.info)",
 	"repository": {
