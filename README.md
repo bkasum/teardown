@@ -7,7 +7,7 @@ Take any page apart. Give it a URL and get its type, color, motion and buttons a
 ![The Teardown page, showing a design system pulled from a website](docs/preview.png)
 
 ```sh
-npx github:bkasum/teardown linear.app
+npx github:bkasum/teardown jig-design-system.vercel.app
 ```
 
 It takes about 20 seconds and needs Node 20 or later, plus Google Chrome or Microsoft Edge.
