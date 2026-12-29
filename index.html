@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" style="color-scheme: dark">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Teardown: take any page apart</title>
+		<meta name="description" content="Give your agent a URL. Get the page's motion, type, color and buttons back as tokens, on a design system page you can click through." />
+		<link rel="icon" href="site/favicon.svg" />
+		<link rel="stylesheet" href="site/base.css" />
+		<link rel="stylesheet" href="site/page.css" />
+		<script type="module" src="site/page.js"></script>
+	</head>
+	<body>
+		<header class="top">
+			<nav class="wrap nav" aria-label="Main">
+				<a href="#top" class="brand">
+					<svg viewBox="0 0 24 24" aria-hidden="true"><path stroke="none" d="M3 3h18v5H3zM3 10h8v11H3zM13 10h8v5h-8zM13 17h8v4h-8z" /></svg>
+					Teardown
+				</a>
+				<a href="https://github.com/bkasum/teardown">GitHub</a>
+				<button type="button" id="theme">Light</button>
+			</nav>
+		</header>
+
+		<main>
+			<div class="wrap hero">
+				<h1>Take any page apart and see how it moves</h1>
+				<p class="lead">Teardown is a skill for your coding agent. Give it a URL. It measures the motion, type, color and buttons, then hands you tokens, a design system page and files for Figma.</p>
+				<div class="actions">
+					<button type="button" class="button" data-copy="prompt">Copy prompt for my agent</button>
+					<a class="button quiet" href="example/index.html">Open the example</a>
+				</div>
+			</div>
+
+			<div class="wrap">
+				<figure class="window">
+					<div class="window-bar"><code id="typed">npx github:bkasum/teardown jig-design-system.vercel.app</code><button type="button" class="button quiet small" data-copy="command">Copy</button></div>
+					<iframe src="example/index.html" title="Example: the design system page Teardown made from the Jig website"></iframe>
+				</figure>
+				<p class="caption">A real result, made from <a href="https://jig-design-system.vercel.app">my own Jig site</a>. Scroll it, and play the durations.</p>
+			</div>
+		</main>
+
+		<footer>
+			<p class="wrap">Made by <a href="https://benkasum.info">Ben Kasum</a>. MIT license. Learn from great pages, then make your own.</p>
+		</footer>
+		<div class="toast" id="toast" role="status"><strong></strong><span></span></div>
+	</body>
+</html>

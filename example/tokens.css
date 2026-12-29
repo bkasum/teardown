@@ -1,0 +1,346 @@
+/* Measured from https://jig-design-system.vercel.app/ on 2026-12-29 with Teardown. Names are guesses: rename them by meaning. */
+
+:root {
+	--duration-instant: 100ms;
+	--duration-fast: 160ms;
+	--duration-base: 240ms;
+	--duration-slow: 400ms;
+	--duration-scenic: 1200ms;
+	--ease-standard: cubic-bezier(0.2, 0, 0, 1);
+	--ease-out: cubic-bezier(0, 0, 0.2, 1);
+	--ease-enter: cubic-bezier(0.16, 1, 0.3, 1);
+	--ease-exit: cubic-bezier(0.7, 0, 0.84, 0);
+	--ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+	--color-background: #ffffff;
+	--color-foreground: #0a0a0a;
+	--color-muted: #a4a4a4;
+	--color-border: #e3e3e3;
+	--color-primary: #171717;
+	--color-accent: #d40c1a;
+	--color-surface-1: #f5f5f5;
+	--color-surface-2: #ffffffcc;
+	--color-text-1: #666666;
+	--color-text-2: #f7c28f;
+	--color-text-3: #0075dd;
+	--radius-xs: 4px;
+	--radius-sm: 6px;
+	--radius-md: 8px;
+	--radius-lg: 10px;
+	--radius-xl: 22px;
+	--radius-2xl: 26px;
+	--radius-full: 9999px;
+	--space-2: 2px;
+	--space-4: 4px;
+	--space-6: 6px;
+	--space-8: 8px;
+	--space-10: 10px;
+	--space-12: 12px;
+	--space-16: 16px;
+	--space-20: 20px;
+	--space-24: 24px;
+	--space-176: 176px;
+	--shadow-1: oklab(0.985 0 0 / 0.25) 0px 0px 0px 1px;
+	--shadow-2: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+	--shadow-3: oklch(0.56 0.19 250) 0px 0px 0px 1px;
+	--shadow-4: oklch(0.915 0 0) 0px 0px 0px 1px;
+}
+
+.text-heading-1 {
+	font: 600 96px/96px "Mona Sans Variable", system-ui, sans-serif;
+	letter-spacing: -0.05em;
+}
+.text-heading-2 {
+	font: 600 72px/72px "Mona Sans Variable", system-ui, sans-serif;
+	letter-spacing: -0.05em;
+}
+.text-heading-3 {
+	font: 600 48px/48px "Mona Sans Variable", system-ui, sans-serif;
+	letter-spacing: -0.05em;
+}
+.text-heading-4 {
+	font: 600 36px/40px "Mona Sans Variable", system-ui, sans-serif;
+	letter-spacing: -0.025em;
+}
+.text-heading-5 {
+	font: 600 24px/32px "Mona Sans Variable", system-ui, sans-serif;
+	letter-spacing: -0.025em;
+}
+.text-body {
+	font: 400 14px/20px "Mona Sans Variable", system-ui, sans-serif;
+	letter-spacing: normal;
+}
+.text-label {
+	font: 500 14px/20px "Mona Sans Variable", system-ui, sans-serif;
+	letter-spacing: normal;
+}
+.text-code {
+	font: 400 14px/28px "Geist Mono Variable", ui-monospace, monospace;
+	letter-spacing: normal;
+}
+.text-code-2 {
+	font: 500 12px/16px "Geist Mono Variable", ui-monospace, monospace;
+	letter-spacing: normal;
+}
+.text-code-3 {
+	font: 400 12px/20px "Geist Mono Variable", ui-monospace, monospace;
+	letter-spacing: normal;
+}
+
+.button-primary {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	color: #fafafa;
+	background-color: #171717;
+	border-radius: 8px;
+	font-family: "Mona Sans Variable", system-ui, sans-serif;
+	font-size: 14px;
+	font-weight: 500;
+	height: 32px;
+	padding-left: 14px;
+	padding-right: 14px;
+	border: 1px solid transparent;
+	cursor: pointer;
+	transition: color var(--duration-fast) var(--ease-standard), background-color var(--duration-fast) var(--ease-standard), border-color var(--duration-fast) var(--ease-standard), box-shadow var(--duration-fast) var(--ease-standard);
+}
+.button-primary:hover {
+	background-color: #161616cc;
+}
+.button-primary:active {
+	background-color: #161616cc;
+}
+.button-primary:focus-visible {
+	box-shadow: oklab(0.56 -0.0649838 -0.178542 / 0.5) 0px 0px 0px 3px;
+	border: 1px solid #0075dd;
+}
+
+.button-outline {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	color: #0a0a0a;
+	background-color: #ffffff;
+	border-radius: 8px;
+	box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+	font-family: "Mona Sans Variable", system-ui, sans-serif;
+	font-size: 14px;
+	font-weight: 500;
+	height: 36px;
+	padding-left: 16px;
+	padding-right: 16px;
+	border: 1px solid #e3e3e3;
+	cursor: pointer;
+	transition: color var(--duration-fast) var(--ease-standard), background-color var(--duration-fast) var(--ease-standard), border-color var(--duration-fast) var(--ease-standard), box-shadow var(--duration-fast) var(--ease-standard);
+}
+.button-outline:hover {
+	background-color: #f5f5f5;
+}
+.button-outline:active {
+	background-color: #f5f5f5;
+}
+.button-outline:focus-visible {
+	box-shadow: oklab(0.56 -0.0649838 -0.178542 / 0.5) 0px 0px 0px 3px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+	border: 1px solid #0075dd;
+}
+
+.button-outline-2 {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	color: #0a0a0a99;
+	background-color: transparent;
+	border-radius: 8px;
+	font-family: "Mona Sans Variable", system-ui, sans-serif;
+	font-size: 14px;
+	font-weight: 500;
+	height: 27px;
+	padding-left: 16px;
+	padding-right: 16px;
+	border: 1px solid transparent;
+	cursor: pointer;
+	transition: all var(--duration-fast) var(--ease-standard);
+}
+.button-outline-2:hover {
+	color: #0a0a0a;
+}
+.button-outline-2:active {
+	color: #0a0a0a;
+}
+.button-outline-2:focus-visible {
+	box-shadow: oklab(0.56 -0.0649838 -0.178542 / 0.5) 0px 0px 0px 3px;
+	border: 1px solid #0075dd;
+	outline: 1px solid #0075dd;
+}
+
+.button-outline-3 {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	color: #666666;
+	background-color: transparent;
+	border-radius: 8px;
+	font-family: "Mona Sans Variable", system-ui, sans-serif;
+	font-size: 14px;
+	font-weight: 500;
+	height: 32px;
+	padding-left: 10px;
+	padding-right: 10px;
+	border: 1px solid transparent;
+	cursor: pointer;
+	transition: color var(--duration-fast) var(--ease-standard), background-color var(--duration-fast) var(--ease-standard), border-color var(--duration-fast) var(--ease-standard), box-shadow var(--duration-fast) var(--ease-standard);
+}
+.button-outline-3:hover {
+	color: #0a0a0a;
+	background-color: #f5f5f5;
+}
+.button-outline-3:active {
+	color: #0a0a0a;
+	background-color: #f5f5f5;
+}
+.button-outline-3:focus-visible {
+	box-shadow: oklab(0.56 -0.0649838 -0.178542 / 0.5) 0px 0px 0px 3px;
+	border: 1px solid #0075dd;
+}
+
+.button-outline-4 {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	color: #0a0a0a;
+	background-color: #ffffff;
+	border-radius: 8px;
+	box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px;
+	font-family: "Mona Sans Variable", system-ui, sans-serif;
+	font-size: 14px;
+	font-weight: 500;
+	height: 27px;
+	padding-left: 16px;
+	padding-right: 16px;
+	border: 1px solid transparent;
+	cursor: pointer;
+	transition: all var(--duration-fast) var(--ease-standard);
+}
+.button-outline-4:focus-visible {
+	box-shadow: oklab(0.56 -0.0649838 -0.178542 / 0.5) 0px 0px 0px 3px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px;
+	border: 1px solid #0075dd;
+	outline: 1px solid #0075dd;
+}
+
+.button-outline-5 {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	color: #0a0a0a;
+	background-color: #ffffff;
+	border-radius: 8px;
+	box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+	font-family: "Mona Sans Variable", system-ui, sans-serif;
+	font-size: 14px;
+	font-weight: 500;
+	height: 32px;
+	padding-left: 10px;
+	padding-right: 10px;
+	border: 1px solid #e3e3e3;
+	cursor: pointer;
+	transition: color var(--duration-fast) var(--ease-standard), background-color var(--duration-fast) var(--ease-standard), border-color var(--duration-fast) var(--ease-standard), box-shadow var(--duration-fast) var(--ease-standard);
+}
+.button-outline-5:hover {
+	background-color: #f5f5f5;
+}
+.button-outline-5:active {
+	background-color: #f5f5f5;
+}
+.button-outline-5:focus-visible {
+	box-shadow: oklab(0.56 -0.0649838 -0.178542 / 0.5) 0px 0px 0px 3px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+	border: 1px solid #0075dd;
+}
+
+.button-outline-6 {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	color: #a4a4a4;
+	background-color: transparent;
+	border-radius: 8px;
+	font-family: "Mona Sans Variable", system-ui, sans-serif;
+	font-size: 14px;
+	font-weight: 500;
+	height: 34px;
+	padding-left: 10px;
+	padding-right: 10px;
+	border: 1px solid transparent;
+	cursor: pointer;
+	transition: all var(--duration-fast) var(--ease-standard);
+}
+.button-outline-6:hover {
+	color: #fafafa;
+}
+.button-outline-6:active {
+	color: #fafafa;
+}
+.button-outline-6:focus-visible {
+	box-shadow: oklab(0.56 -0.0649838 -0.178542 / 0.5) 0px 0px 0px 3px;
+	border: 1px solid #0075dd;
+	outline: 1px solid #0075dd;
+}
+
+.button-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	width: 32px;
+	color: #666666;
+	background-color: transparent;
+	border-radius: 8px;
+	font-family: "Mona Sans Variable", system-ui, sans-serif;
+	font-size: 14px;
+	font-weight: 500;
+	height: 32px;
+	padding-left: 0px;
+	padding-right: 0px;
+	border: 1px solid transparent;
+	cursor: pointer;
+	transition: color var(--duration-fast) var(--ease-standard), background-color var(--duration-fast) var(--ease-standard), border-color var(--duration-fast) var(--ease-standard), box-shadow var(--duration-fast) var(--ease-standard);
+}
+.button-icon:hover {
+	color: #0a0a0a;
+	background-color: #f5f5f5;
+}
+.button-icon:active {
+	color: #0a0a0a;
+	background-color: #f5f5f5;
+}
+.button-icon:focus-visible {
+	box-shadow: oklab(0.56 -0.0649838 -0.178542 / 0.5) 0px 0px 0px 3px;
+	border: 1px solid #0075dd;
+}
+
+@keyframes spin { 
+	100% { transform: rotate(360deg); }
+}
+@keyframes sonner-fade-in { 
+	0% { opacity: 0; transform: scale(0.8); }
+	100% { opacity: 1; transform: scale(1); }
+}
+@keyframes sonner-fade-out { 
+	0% { opacity: 1; transform: scale(1); }
+	100% { opacity: 0; transform: scale(0.8); }
+}
+@keyframes sonner-spin { 
+	0% { opacity: 1; }
+	100% { opacity: 0.15; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	[class^="button-"] {
+		transition-duration: 1ms;
+	}
+}

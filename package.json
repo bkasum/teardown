@@ -1,0 +1,22 @@
+{
+	"name": "@bkasum/teardown",
+	"version": "0.1.0",
+	"description": "Take any page apart. Pulls its motion, type, color and buttons into tokens and a design system page.",
+	"license": "MIT",
+	"author": "Ben Kasum (https://benkasum.info)",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/bkasum/teardown.git"
+	},
+	"keywords": ["design-system", "design-tokens", "motion", "reverse-engineering", "agent-skill", "figma"],
+	"type": "module",
+	"bin": { "teardown": "./src/cli.js" },
+	"files": ["src", "skills", "site/base.css", "site/fonts"],
+	"scripts": {
+		"dev": "python3 -m http.server 5201 --bind 127.0.0.1",
+		"example": "node src/cli.js https://jig-design-system.vercel.app --out example",
+		"test": "node --test"
+	},
+	"dependencies": { "playwright-core": "^1.61.1" },
+	"engines": { "node": ">=20" }
+}
